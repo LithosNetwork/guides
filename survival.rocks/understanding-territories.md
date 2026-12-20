@@ -19,6 +19,15 @@ You get 8 chunks to start off with, and 8 extra chunks for every resident. Examp
 
 Archons and viziers can access all claims within the claimed chunks of their territory.
 
+### Teleportation
+
+Territories have one big advantage when it comes to teleporting. Teleportation is very limited in the server, but is allowed in the following situation:
+- The target location is within claimed territory chunks, and
+- the player that wants to teleport is located within the same territory claim, and
+- the player is a resident of that territory.
+
+The territory's townhall can only once be teleport to, for newly joined residents. They can teleport to it using `/t townhall`. After this first time, a waypoint will show up if the player is outside claimed territory chunks.
+
 ## Joining a territory
 
 A territory can be set up in two ways:
