@@ -1,7 +1,7 @@
 # Understanding the tax system for companies
 The economy of survival.rocks currently has the following tax systems.
 ### Shop Income Tax
-In short: No tax is paid when 20 shop chests or less are owned. The guide for this tax explains what happens when you go over 20 shop chests.
+In short: No tax is paid when 10 shop chests or less are owned. The guide for this tax explains what happens when you go over 10 shop chests.
 <!-- ### Dividend Tax -->
 
 ## Definitions
@@ -45,30 +45,29 @@ After this, we multiply the distinct tax identifiers of a company with the priva
 |Company B|21|0.25|5.25|
 |**Total**|||22.25|
 
-This total amount is the 'real' amount of items the private shareholder is selling (**_r_**), and it will be used to calculate tax. The next step would then be to calculate the tax percentage. For this we use a formula: **_t_ = (25 × log(_r_ - 6.817) - 28)**. In this formula, **_r_** is the real calculated amount of items a private shareholder is selling. In the previous example **_r_** is 22.25. This results in **_t_**, the tax percentage for the private shareholder. The tax percentage cannot be negative, so any negative number is adjusted to 0. This is the case for the first 20 shop chests. See this image for a graph of the formula:
-![image](https://github.com/user-attachments/assets/0377b864-402c-43d7-aa8b-7798fdb9855b)
+This total amount is the 'real' amount of items the private shareholder is selling (**_r_**), and it will be used to calculate tax. The next step would then be to calculate the tax percentage. For this we use a formula: **_t_ = (66.4 × log(_r_ + 30) - 106.4)**. In this formula, **_r_** is the real calculated amount of items a private shareholder is selling. In the previous example **_r_** is 22.25. This results in **_t_**, the tax percentage for the private shareholder. The tax percentage cannot be negative, so any negative number is adjusted to 0. This is the case for the first 10 shop chests. See this image for a graph of the formula:
+
+![image](https://github.com/user-attachments/assets/ce9cbb52-560d-4421-b452-f67adab28ca9)
 
 Here is an overview of the tax percentage for a few points:
 
 |Calculated items selling (**_r_**)|Tax percentage|
 |-|-|
 |0|0.00%|
-|20|0.00%|
-|20.5|0.40%|
-|21|0.79%|
-|22|1.53%|
-|23|2.23%|
-|24|2.88%|
-|25|3.49%|
-|30|6.13%|
-|40|10.02%|
-|50|12.88%|
-|100|21.23%|
+|10|0.00%|
+|10.5|0.34%|
+|15|3.37%|
+|20|6.41%|
+|25|9.16%|
+|30|11.67%|
+|40|16.11%|
+|50|19.97%|
+|100|33.97%|
 
 ## Real examples
-- **You fully own only one company.** — No tax is levied when this company has 20 shop chests or less. The company count is 1.00, so the distinct amount of tax identifiers can directly be used as **_r_** in the formula.
-- **You own only one company for 20%.** — Your company count is 0.20. This means you can have 100 distinct tax identifiers tax free, by dividing 20 by 0.20. Keep in mind that you only receive 20% of the profit from the company.
-- **You fully own only two companies.** — No tax is levied when the total of both companies is 20 shop chests or less. The company count is 1.00 for both companies. The distinct amount of tax identifiers from both companies combined can directly be used as **_r_** in the formula.
+- **You fully own only one company.** — No tax is levied when this company has 10 shop chests or less. The company count is 1.00, so the distinct amount of tax identifiers can directly be used as **_r_** in the formula.
+- **You own only one company for 20%.** — Your company count is 0.20. This means you can have 50 distinct tax identifiers tax free, by dividing 20 by 0.20. Keep in mind that you only receive 20% of the profit from the company.
+- **You fully own only two companies.** — No tax is levied when the total of both companies is 10 shop chests or less. The company count is 1.00 for both companies. The distinct amount of tax identifiers from both companies combined can directly be used as **_r_** in the formula.
 - **You own one company fully, and one company for 25%.** — See the example of the explanation.
 - **You own one company for 50%, and one for 25%.** — This is where it gets a little more difficult. When you look at the example of the explanation, and we replace the 100% percentage ownership for Company A with 50%, the 'real' amount of items will be 13.75, instead of 22.25 in the example. This 13.75 can be used as **_r_** in the formula.
 
