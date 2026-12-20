@@ -26,6 +26,8 @@ Territories have one big advantage when it comes to teleporting. Teleportation i
 - the player that wants to teleport is located within the same territory claim, and
 - the player is a resident of that territory.
 
+In short: Residents can teleport freely within their territory's claimed chunks.
+
 The territory's townhall can only once be teleport to, for newly joined residents. They can teleport to it using `/t townhall`. After this first time, a waypoint will show up if the player is outside claimed territory chunks.
 
 ## Joining a territory
