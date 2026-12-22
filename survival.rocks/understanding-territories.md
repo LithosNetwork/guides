@@ -59,3 +59,9 @@ Every territory has its own chat, just for its residents. Use `/t chat` to talk 
 ### Discord
 
 Some territories have their own Discord server. Find the Discord server invite of your territory with `/t discord`.
+
+## Frequently asked questions
+
+## What is the difference between territories and claims?
+
+Territories and claims cannot really be compared. Territories are made to bring players together in a small organized community. The territory can mark one area for that group of players. This has some real advantages, for example: Players can teleport freely within the territory's claimed chunks, and territory viziers can access all claims within territory claimed chunks. So, claimed chunks are just to mark the area, it doesn't have protection from damage by other players. This is where claims still play a role: All residents should still claim their own structures using a Golden Shovel. Or one big claim can be created for the territory, with subdivided claims. Normal claims are a basic feature of the server and used by every player. Territories are optional and additional to the player's experience.
