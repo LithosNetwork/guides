@@ -1,6 +1,6 @@
 # Creating shop chests to sell items
 ## How to create a shop chest to sell items?
-Make sure you are at least level 50 in the server. View your current level with /levels.
+Make sure you are at least level 15 in the server. View your current level with /levels.
 1. First, you have to (partially) own a company. To create a company, use `/create company`, and click the link. Read through the contract and attach a fictional signature on the page.
 2. Place down a chest or barrel and put the item you want to sell into that container.
 3. Place a sign around it (above, attached to, next to, or below the container), with this on the sign:
