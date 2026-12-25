@@ -11,7 +11,7 @@ Make sure you are at least level 15 in the server. View your current level with 
 
 If you want to buy items from players, you have to prefix the number on line 3 with an 'S'. You will then also need to deposit coins into your company by doing `/company <name> deposit <coins>`. These coins will then be used to pay for the items people sell to your shop. When the company's balance runs out, others will be unable to sell to your company.
 
-*Note that if you own more than 20 shop chests, your sales will be taxed. More about that at survival.rocks/guides/tax-system.*
+*Note that if you own more than 10 shop chests, your sales will be taxed. More about that at survival.rocks/guides/tax-system.*
 
 #### Picture: Creating a shop chest
 
