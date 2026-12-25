@@ -1,6 +1,6 @@
 # Selling subdivided claims as plots
 ## Create a properties company
-You have to (partially) own a company of the type "**properties**" to sell plots. Create one if you don't own one. For this, make sure you are at least level 50 in the server. View your current level with /levels. To create a company, use `/create company`, and click the link. **Select "Properties" as company type.** Read through the contract and attach a fictional signature on the page.
+You have to (partially) own a company of the type "**properties**" to sell plots. Create one if you don't own one. For this, make sure you are at least level 15 in the server. View your current level with /levels. To sell plots, you need to be at least level 75. To create a company, use `/create company`, and click the link. **Select "Properties" as company type.** Read through the contract and attach a fictional signature on the page.
 
 ## Claim a plot
 Plots that are for sale must always be a *subdivided* claim. So to create a claim that is ready to be sold, make a normal claim (that can hold multiple subdivided claims), hold a golden shovel and type `/subdivideclaim`. Then click from corner to corner to create a subdivided claim.
