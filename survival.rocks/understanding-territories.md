@@ -8,8 +8,8 @@ Residents in a territory can have the following roles:
 
 - **Resident:** A player who is a member of a territory.
 - **Archon:** The leader of a territory. A territory can have multiple archons, but a player can only be archon of one territory.
-- **Vizier:** A trusted admin of the archon(s), with fewer permissions than an archon.
-- **Constable:** A role for players who help keep order in the territory, with limited permissions.
+- **Vizier:** A trusted admin of the archon(s), with fewer permissions than an archon. This role has permission to kick residents and to deposit coins to the territory's balance.
+- **Constable:** A role for players who help keep order in the territory, with limited permissions. This role has permission to invite players to the territory and permission to (un)claim chunks for the territory.
 
 ## Claiming chunks
 
@@ -48,7 +48,7 @@ You automatically become a resident of a territory when you buy a plot inside it
 1. The chunk is claimed by the territory.
 2. The join cost of the territory is 0.
 3. The buyer is not already resident of a territory: Players can only be resident of one territory. The sale is canceled if the player is already resident of a territory, if the claim is inside a territory.
-4. One of the private shareholders of the selling company has territory invite permissions.
+4. One of the private shareholders of the selling company has territory invite permissions (constable or higher).
 
 Archons can change this with `/archon settings plot-sale-become-resident`.
 
