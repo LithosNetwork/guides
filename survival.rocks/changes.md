@@ -1,4 +1,4 @@
-## Changes in Season 5 compared to Season 4 and Vanilla mechanics
+## Changes compared to Season 4 and Vanilla mechanics
 These changes took effect on December 21, 2026.
 
 - **Teleportation is limited.** Only four commands allow teleportation across the entire world, these are: /bed, /spawn, /back (only once), and /territory townhall (only once). All other commands will show a waypoint if the location is too far. A waypoint is a compass or beacon beam that points you into the right direction. Teleportation is only allowed if the target location:
@@ -18,6 +18,9 @@ These changes took effect on December 21, 2026.
 
 - Shulkers can respawn in End cities, so there is no limited supply of Shulker Shells.
 - Iron Ore will drop twice the amount of Raw Iron, to compensate for Iron Golems being hard to manually kill.
+
+## Other general notes
+
 - Creepers still drop Music Discs if killed by a Skeleton.
 - Magma Cubes and Slimes still drop Froglights if killed by a Frog.
 - Mobs still drop their head when killed by a charged Creeper.
