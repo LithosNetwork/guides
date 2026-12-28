@@ -15,6 +15,32 @@ Every company has so-called "private shares" that determine who own(s) the compa
 
 Fun fact: The company starts out with an odd number of private shares (ten thousand and _eighty_), because that number is dividable by 1, 2, 3, 4, 5, 6, 7, 8, and 9. That way it is easy to give shareholders the same amount of shares. If you want the company to be equally owned by 3 players, each player could have 3,360 shares.
 
+## Employees
+
+You can hire other players to help run your shops or do tasks for you, and pay them a daily wage for that. Employees only really have access to open shop chests; they don't have access to any settings. However, they will be added to the company Discord thread. You will need to make sure there is enough coins in your company balance to pay them. Use the following comands to hire or fire an employee:
+
+- `/company <company_name> hire <player> <wage>`
+- `/company <company_name> fire <player>`
+- And then to make sure you have enough coins to pay them: `/company <company_name> deposit <amount>`
+
+Payout of coins stops when there is not enough coins in the company balance anymore. A good way to keep coins in the balance, is to set the savings rate of the company, so that coins from sales go directly into the company balance.
+
+## Permissions
+
+Here is a comparison between a private shareholders and employees in terms of permissions.
+
+| Permission | Private shareholder | Employee |
+| -- | -- | -- |
+| Open shop chests to add or remove items | ✅ | ✅ |
+| Create a plot for sale | ✅ | ✅ |
+| Join the company Discord thread | ✅ | ✅ |
+| Receive a fixed daily payout (set by private shareholder) | ❌ | ✅ |
+| Create a shop chest | ✅ | ❌ |
+| Withdraw coins from the company balance | ✅ | ❌ |
+| Company ownership, manage settings, etc. | ✅ | ❌ |
+
+
+
 ## Cash register
 Coins from a sale or transaction are always queued to be paid out. This payout is done once every hour. So don't worry if you haven't received the coins from a sale within a few minutes!
 
@@ -40,16 +66,6 @@ Once you have your hex color code, you can copy it into the command `/company <c
 It is recommended to set a logo for your company. You can do this by either creating a banner in-game or creating map art. Then hold the banner or map art in your hand, and use `/company <company_name> set-logo`. The logo (banner or map art) will then be displayed on the website next to your company name.
 
 You can view your logo, along with other company details directly with `/company <company_name> website-url`.
-
-## Employees
-
-You can hire other players to help run your shops or do tasks for you, and pay them a daily wage for that. Employees only really have access to open shop chests; they don't have access to any settings. However, they will be added to the company Discord thread. You will need to make sure there is enough coins in your company balance to pay them. Use the following comands to hire or fire an employee:
-
-- `/company <company_name> hire <player> <wage>`
-- `/company <company_name> fire <player>`
-- And then to make sure you have enough coins to pay them: `/company <company_name> deposit <amount>`
-
-Payout of coins stops when there is not enough coins in the company balance anymore. A good way to keep coins in the balance, is to set the savings rate of the company, so that coins from sales go directly into the company balance.
 
 ## Company thread
 
