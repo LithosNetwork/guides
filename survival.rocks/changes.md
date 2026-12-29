@@ -12,7 +12,7 @@ These changes took effect on December 21, 2026.
 - **Minecraft experiments are enabled.** Two well-documented experiments supported by Minecraft have been enabled:
   - [Villager Trade Rebalance](https://minecraft.wiki/w/Villager_Trade_Rebalance)
   - [Minecart Improvements](https://minecraft.wiki/w/Minecart_Improvements)
-- **Beds play a key role in teleportation.** You can set one bed spawn in both the overworld and the resource world. You can access these locations from anywhere, using /bed. When your bed is broken, /bed is still accessible.
+- **Beds play a key role in teleportation.** You can set one bed spawn in both the overworld and the resource world. You can access these locations from anywhere by using /bed. Compasses will also point to this bed location. When your bed is broken, /bed is still accessible and your compass will still point to it.
 
 ## Exceptions regarding the listed changes, to keep gameplay fair
 
