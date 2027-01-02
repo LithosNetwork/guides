@@ -7,17 +7,15 @@ Territories are player-made settlements where players join together and build a 
 Residents in a territory can have the following roles:
 
 - **Resident:** A player who is a member of a territory.
-- **Archon:** The leader of a territory. A territory can have multiple archons, but a player can only be archon of one territory.
-- **Vizier:** A trusted admin of the archon(s), with fewer permissions than an archon. This role has permission to kick residents and to deposit coins to the territory's balance.
-- **Constable:** A role for players who help keep order in the territory, with limited permissions. This role has permission to invite players to the territory and permission to (un)claim chunks for the territory.
+- **Constable:** A role for players who help keep order in the territory.
+- **Vizier:** A trusted admin of the archon(s).
+- **Archon:** The leader(s) of a territory.
 
-## Claiming chunks
+See the guide about [managing a territory](https://survival.rocks/guides/managing-territories) for more information about these roles and their permissions.
 
-A territory can only claim chunks at one location. Every claimed chunk has to touch another claimed chunk, so you cannot have separate regions. This keeps a territory a real community in one place.
+## Claiming and "territory chunks"
 
-You get 8 chunks to start off with, and 8 extra chunks for every resident. Example: A territory with 5 residents can claim 8 + (5 × 8) = 48 chunks.
-
-Archons and viziers can access all claims within the claimed chunks of their territory.
+A territory can only claim chunks in one location. Every claimed chunk has to touch another claimed chunk, so you cannot have separate regions. This keeps a territory a real community in one place. Archons and viziers can access all claims within the claimed chunks of their territory.
 
 ### Teleportation
 
@@ -49,8 +47,6 @@ You automatically become a resident of a territory when you buy a plot inside it
 2. The join cost of the territory is 0.
 3. The buyer is not already resident of a territory: Players can only be resident of one territory. The sale is canceled if the player is already resident of a territory, if the claim is inside a territory.
 4. One of the private shareholders of the selling company has territory invite permissions (constable or higher).
-
-Archons can change this with `/archon settings plot-sale-become-resident`.
 
 ## Territory chat
 
